@@ -1,0 +1,5 @@
+.venv
+__pycache__/
+uploads/
+metadata.db
+vector_index

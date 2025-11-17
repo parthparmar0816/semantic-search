@@ -1,0 +1,13 @@
+langchain
+langchain-text-splitters
+langchain-community
+langchain-ollama
+fastapi
+uvicorn
+pypdf
+python-multipart
+transformers
+faiss-cpu
+torch
+python-docx
+scikit-learn
